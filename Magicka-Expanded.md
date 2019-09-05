@@ -18,3 +18,9 @@ This framework depends on many new features in MWSE-Lua, so updating MWSE on a r
 After confirming all requirements are in place, you can install the framework as normal. 
 - Use a mod management tool to install the desired BAIN components from the BAIN package. If you only intend to develop dependent mods, only the component *00 - Framework** is needed, but I recommend including the other components for reference material. 
 - If you installed any of the other BAIN components, use a leveled list merger to merge leveled lists.
+
+## Getting Started
+The [Getting Started](https://github.com/OperatorJack/Magicka-Expanded/wiki/Getting-Started) guide describes how to begin developing new magic effects using the Magicka Expanded framework.
+
+## API
+
