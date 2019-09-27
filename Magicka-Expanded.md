@@ -6,6 +6,9 @@ It does this by exposing a set of functions through MWSE-Lua that allow modders 
 
 This mod is not compatible with OpenMW due to the reliance on MWSE-Lua.
 
+## Repository License
+Please refer to the [license page](https://github.com/OperatorJack/Magicka-Expanded/wiki/License) for information regarding the license on this repository. Please note this repository has different permissions than the official release.
+
 ## Requirements
 Using this framework has the following requirements:
 - *The Elder Scrolls III: Morrowind*
